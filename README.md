@@ -1,6 +1,6 @@
 # 🎬 React Netflix Clone
 
-Netflix UI를 모티브로 제작한 React 기반 클론 프로젝트입니다.  
+Netflix UI를 모티브로 제작한 React 기반 클론 프로젝트입니다.
 인기 콘텐츠를 스와이프 형태로 확인할 수 있으며, Axios로 TMDB API와 통신하고 Swiper로 캐러셀 UI를 구현했습니다.
 
 ---
